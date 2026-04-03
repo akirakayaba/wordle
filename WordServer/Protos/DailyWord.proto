@@ -1,0 +1,25 @@
+syntax = "proto3";
+
+option csharp_namespace = "WordServer.Protos";
+
+package word;
+service GetWord
+{
+rpc GetDailyWord (Empty) returns (DailyWord);
+rpc ValidateWord (WordToValidate) returns (IsValidWord);
+}
+
+message IsValidWord
+{
+bool valid =1;
+}
+message DailyWord {
+string word =1;
+}
+
+message Empty{}
+
+message WordToValidate
+{
+string WordToVali = 1;
+}

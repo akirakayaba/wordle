@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "WordServer\\WordServer.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "WordleGameServer\\WordleGameServer.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "WordleGameClient\\WordleGameClient.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

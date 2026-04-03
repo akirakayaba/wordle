@@ -1,0 +1,30 @@
+syntax = "proto3";
+option csharp_namespace = "WordleGameServer.Protos";
+package wordle;
+
+service DailyWordle {
+    rpc Play (stream GuessRequest) returns (stream GuessResponse);
+    rpc GetStats (Empty) returns (GameStats);
+}
+
+message GuessRequest {
+    string playerGuess = 1;
+}
+
+message GuessResponse {
+    repeated string letterResults = 1;
+    bool isGameOver = 2;
+    bool isWinner = 3;
+    repeated string availableLetters = 4;
+    repeated string includedLetters = 5;
+    repeated string excludedLetters = 6;
+    bool isValidGuess = 7;
+}   
+
+message GameStats {
+    int32 totalPlayers = 1;
+    double winPercent = 2;
+    repeated int32 guessDistribution = 3;
+}
+
+message Empty {}

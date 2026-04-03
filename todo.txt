@@ -1,0 +1,5 @@
+todo: update the UpdateStats method to change the gamestate.json format
+	  so that it changes an resets according to the day or could add a field as and index of the day
+
+	  also need to change the int to index logic in WordServer so that it will use all the words from today
+	  to 2315 days (XD)
